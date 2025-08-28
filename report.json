@@ -1,0 +1,66 @@
+{
+  "scanned_at": "2025-08-28T10:25:50.149933+00:00",
+  "target": "http://dripplescollection.com",
+  "http": {
+    "ok": true,
+    "status_code": 200,
+    "reason": "OK",
+    "elapsed_ms": 1626,
+    "final_url": "http://dripplescollection.com/",
+    "headers": {
+      "Server": "uhttpd/1.0.0",
+      "Date": "Thu, 28 Aug 2025 10:25:54 GMT",
+      "Content-Type": "text/html; charset=\"UTF-8\"",
+      "Connection": "close",
+      "Content-Length": "281"
+    }
+  },
+  "checks": {
+    "security_headers": {
+      "present": [],
+      "missing": [
+        "Content-Security-Policy",
+        "Cross-Origin-Embedder-Policy",
+        "Cross-Origin-Opener-Policy",
+        "Cross-Origin-Resource-Policy",
+        "Permissions-Policy",
+        "Referrer-Policy",
+        "X-Content-Type-Options",
+        "X-Frame-Options"
+      ],
+      "values": {
+        "Strict-Transport-Security": "n/a (HTTPS recommended to enable HSTS)"
+      },
+      "notes": [
+        "Server header is exposed: consider minimizing or removing version details."
+      ]
+    },
+    "cookies": {
+      "cookies_found": 0,
+      "issues": [],
+      "details": []
+    },
+    "mixed_content": {
+      "skipped": true,
+      "reason": "Target is not HTTPS; mixed content check not applicable."
+    },
+    "robots_txt": {
+      "present": false,
+      "status_code": 404
+    },
+    "sitemap_xml": {
+      "present": false,
+      "status_code": 404
+    },
+    "technologies": {
+      "hints": [
+        "Server header present: 'uhttpd/1.0.0'. Consider removing version details."
+      ],
+      "cms_clues": []
+    },
+    "tls": {}
+  },
+  "notes": [
+    "Passive checks only. Ensure you have permission to test the target."
+  ]
+}

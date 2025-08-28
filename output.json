@@ -1,0 +1,57 @@
+{
+  "scanned_at": "2025-08-28T11:04:21.358495+00:00",
+  "target": "hamad.qa",
+  "http": {
+    "ok": false,
+    "status_code": null,
+    "reason": "Invalid URL 'hamad.qa': No scheme supplied. Perhaps you meant https://hamad.qa?",
+    "elapsed_ms": 1,
+    "final_url": "hamad.qa",
+    "headers": {}
+  },
+  "checks": {
+    "security_headers": {
+      "present": [],
+      "missing": [
+        "Content-Security-Policy",
+        "Cross-Origin-Embedder-Policy",
+        "Cross-Origin-Opener-Policy",
+        "Cross-Origin-Resource-Policy",
+        "Permissions-Policy",
+        "Referrer-Policy",
+        "X-Content-Type-Options",
+        "X-Frame-Options"
+      ],
+      "values": {
+        "Strict-Transport-Security": "n/a (HTTPS recommended to enable HSTS)"
+      },
+      "notes": []
+    },
+    "cookies": {
+      "cookies_found": 0,
+      "issues": [],
+      "details": []
+    },
+    "mixed_content": {
+      "skipped": true,
+      "reason": "Non-HTML or empty response"
+    },
+    "robots_txt": {
+      "present": false,
+      "error": "Invalid URL '/robots.txt': No scheme supplied. Perhaps you meant https:///robots.txt?"
+    },
+    "sitemap_xml": {
+      "present": false,
+      "error": "Invalid URL '/sitemap.xml': No scheme supplied. Perhaps you meant https:///sitemap.xml?"
+    },
+    "technologies": {
+      "notes": [
+        "Insufficient HTML to infer technologies."
+      ]
+    },
+    "tls": {}
+  },
+  "notes": [
+    "Passive checks only. Ensure you have permission to test the target."
+  ]
+}
