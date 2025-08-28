@@ -1,0 +1,53 @@
+{
+    "scanned_at": "2025-08-28T12:00:00+00:00",
+    "url": "https://example.com",
+    "http": {
+        "status_code": 200,
+        "reason": "OK",
+        "ok": true
+    },
+    "checks": {
+        "security_headers": {
+            "present": [
+                "Strict-Transport-Security",
+                "X-Content-Type-Options"
+            ],
+            "missing": [
+                "Content-Security-Policy"
+            ]
+        },
+        "cookies": {
+            "cookies_found": 1,
+            "issues": [],
+            "cookies": [
+                {
+                    "name": "sessionid",
+                    "secure": true,
+                    "httponly": true,
+                    "samesite": "Lax"
+                }
+            ]
+        },
+        "mixed_content": {
+            "count": 0
+        },
+        "robots_txt": {
+            "present": true
+        },
+        "sitemap_xml": {
+            "present": false
+        },
+        "tls": {
+            "tls_version": "TLSv1.3",
+            "issuer": {
+                "commonName": "DigiCert TLS RSA SHA256 2020 CA1"
+            },
+            "subject": {
+                "commonName": "example.com"
+            },
+            "not_after": "2026-08-12T12:00:00+00:00",
+            "days_until_expiry": 710,
+            "ok": true
+        }
+    }
+}
