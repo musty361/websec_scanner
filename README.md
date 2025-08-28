@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # WebSec Scanner (Passive, Consent-Based)
 
 A lightweight, **passive** website security scanner for defensive use. It performs non-intrusive checks (headers, TLS certificate, cookies, mixed content, robots/sitemap presence, and basic tech exposure) and produces a human-readable report (Markdown/HTML/JSON).
@@ -44,3 +45,6 @@ You can view sample reports in the [`report-examples/`](report-examples) folder:
 
 ## License
 MIT
+=======
+# websec_scanner
+>>>>>>> fdd4b7792213cc84cc12eec847da136355d527ba
